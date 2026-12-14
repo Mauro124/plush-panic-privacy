@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Plush Panic!</title>
+  <style>
+    :root {
+      --bg: #FBF4E4;
+      --card: #FFFDF7;
+      --border: #DFC8A6;
+      --ink: #4A2A14;
+      --muted: #7C5232;
+      --accent: #FF6B57;
+      --gold: #FFB830;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, rgba(223, 200, 166, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(223, 200, 166, 0.35) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 3px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 28px rgba(74, 42, 20, 0.12);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px dashed var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.7rem;
+      color: var(--ink);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-switch button {
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 800;
+      border-radius: 12px;
+      padding: 6px 14px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    h2 {
+      margin-top: 22px;
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+      color: var(--ink);
+    }
+    p, li { color: var(--muted); }
+    a { color: #1C7ED6; font-weight: 600; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 2px dashed var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <span class="badge">More Than Code</span>
+        <h1>Plush Panic! — Privacy Policy</h1>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section id="sec-es">
+      <p><strong>Última actualización:</strong> 13 de diciembre de 2026</p>
+      <p>
+        Esta Política de Privacidad describe cómo <strong>More Than Code (MTC)</strong> trata la información
+        en las aplicaciones móviles <strong>Plush Panic!</strong> (<code>com.mtc.plushpanic</code>) y
+        <strong>Plush Panic! Free</strong> (<code>com.mtc.plushpanic.free</code>).
+      </p>
+
+      <h2>1. Datos guardados en tu dispositivo</h2>
+      <p>
+        Tu progreso del juego (puntaje máximo, oleada guardada, botones dorados, skins desbloqueadas,
+        mejoras del taller, misiones y preferencias de sonido/mira) se almacena <strong>exclusivamente de forma local</strong>
+        en tu dispositivo mediante almacenamiento interno (<code>SharedPreferences</code>). No requerimos registro ni
+        enviamos estos datos a servidores propios.
+      </p>
+
+      <h2>2. Publicidad y SDKs de terceros (Google AdMob)</h2>
+      <p>
+        <strong>Plush Panic! Free</strong> muestra anuncios (banner, intersticiales y videos bonificados opcionales).
+        <strong>Plush Panic!</strong> (versión paga) únicamente ofrece videos bonificados opcionales (+1 vida) iniciados por el usuario.
+      </p>
+      <p>
+        Utilizamos <strong>Google AdMob</strong>, que puede recopilar y procesar automáticamente ciertos datos técnicos
+        (como identificador de publicidad del dispositivo, dirección IP aproximada, interacciones con anuncios y diagnósticos de fallos)
+        para mostrar, medir y proteger la entrega de anuncios. Podés consultar la política de Google en:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
+      </p>
+
+      <h2>3. Compartir la aplicación</h2>
+      <p>
+        Al tocar la opción opcional de compartir la app, se abre el selector nativo de tu sistema operativo.
+        No accedemos a tus contactos ni leemos el contenido enviado.
+      </p>
+
+      <h2>4. Privacidad infantil</h2>
+      <p>
+        Plush Panic! está orientado a una audiencia general mayor de 13 años y no recopila intencionalmente
+        datos personales de menores de 13 años.
+      </p>
+
+      <h2>5. Tus opciones</h2>
+      <ul>
+        <li>Podés restablecer o limitar el identificador de publicidad desde los ajustes de privacidad de Android/iOS.</li>
+        <li>Podés borrar todos los datos locales del juego desinstalando la aplicación o borrando su almacenamiento en ajustes del dispositivo.</li>
+      </ul>
+
+      <h2>6. Contacto</h2>
+      <p>
+        Si tenés dudas sobre esta política, escribinos a
+        <a href="mailto:mtc.morethancode@gmail.com">mtc.morethancode@gmail.com</a>.
+      </p>
+    </section>
+
+    <section id="sec-en" class="hidden">
+      <p><strong>Last updated:</strong> December 13, 2026</p>
+      <p>
+        This Privacy Policy explains how <strong>More Than Code (MTC)</strong> handles information in the mobile games
+        <strong>Plush Panic!</strong> (<code>com.mtc.plushpanic</code>) and
+        <strong>Plush Panic! Free</strong> (<code>com.mtc.plushpanic.free</code>).
+      </p>
+
+      <h2>1. Locally Stored Game Data</h2>
+      <p>
+        Your game progress (high score, saved wave, golden buttons, unlocked skins, workshop upgrades,
+        missions, and sound/aim preferences) is stored <strong>locally on your device</strong> using local storage
+        (<code>SharedPreferences</code>). We do not require user accounts or upload your gameplay progress to our own servers.
+      </p>
+
+      <h2>2. Advertising &amp; Third-Party SDKs (Google AdMob)</h2>
+      <p>
+        <strong>Plush Panic! Free</strong> displays banner, interstitial, and optional rewarded video ads.
+        <strong>Plush Panic!</strong> (Paid) only offers optional user-initiated rewarded video ads (+1 life).
+      </p>
+      <p>
+        We use <strong>Google AdMob</strong>, which may automatically collect and process technical data
+        (such as device/advertising IDs, approximate IP-based location, ad interactions, and crash/performance diagnostics)
+        to serve, measure, and prevent fraud in advertising. See Google's Privacy Policy at:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>.
+      </p>
+
+      <h2>3. App Sharing</h2>
+      <p>
+        Using the optional share button invokes your operating system's native share sheet.
+        We do not access your contacts or read shared messages.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Plush Panic! is intended for a general audience aged 13 and older and does not knowingly collect
+        personal information from children under 13.
+      </p>
+
+      <h2>5. Your Choices</h2>
+      <ul>
+        <li>You can reset or limit ad personalization in your Android/iOS device privacy settings.</li>
+        <li>You can delete all locally saved game data at any time by clearing app storage or uninstalling the app.</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy questions, contact us at
+        <a href="mailto:mtc.morethancode@gmail.com">mtc.morethancode@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 More Than Code (MTC) • <a href="mailto:mtc.morethancode@gmail.com">mtc.morethancode@gmail.com</a>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
